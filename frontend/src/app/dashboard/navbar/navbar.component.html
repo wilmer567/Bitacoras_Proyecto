@@ -1,0 +1,20 @@
+<nav class="navbar glass-panel">
+  <div class="navbar-search">
+    <span class="material-icons-outlined search-icon">search</span>
+    <input type="text" placeholder="Search..." class="search-input">
+  </div>
+
+  <div class="navbar-actions">
+    <button class="icon-btn">
+      <span class="material-icons-outlined">notifications</span>
+    </button>
+    
+    <div class="user-profile">
+      <div class="avatar">{{ user.avatar }}</div>
+      <span class="user-name">{{ user.name }}</span>
+      <button (click)="logout()" class="icon-btn logout-btn" title="Logout">
+        <span class="material-icons-outlined">logout</span>
+      </button>
+    </div>
+  </div>
+</nav>
